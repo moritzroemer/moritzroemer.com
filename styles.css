@@ -156,3 +156,15 @@ img {
 #quarto-header .nav-link {
   color: white !important;
 }
+
+:root {
+  --quarto-scss-export-navbar-bg: #0000ff !important;
+  --quarto-scss-export-navbar-default: #0000ff !important;
+  --quarto-scss-export-primary: #0000ff !important;
+  --bs-primary: #0000ff !important;
+}
+
+#quarto-header .navbar-brand,
+#quarto-header .nav-link {
+  color: white !important;
+}
