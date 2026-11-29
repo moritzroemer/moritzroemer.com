@@ -1,6 +1,25 @@
 ---
 title: "Moritz Roemer | Curator and Researcher"
 description: "Moritz Roemer is a curator and researcher at the Museum Europäischer Kulturen in Berlin working on museums, history of science and technology, material culture, and human–environment relations."
+include-in-header:
+  text: |
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Moritz Roemer",
+      "jobTitle": "Curator and Researcher",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Museum Europäischer Kulturen"
+      },
+      "url": "https://moritzroemer.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/moritz-roemer-82a41b153/",
+        "https://orcid.org/0009-0005-1896-8372"
+      ]
+    }
+    </script>
 ---
 
 I am a curator and researcher working at the intersection of history of science, technology studies, museum practice, and material culture.
