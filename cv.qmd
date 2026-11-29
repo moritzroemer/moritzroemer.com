@@ -1,7 +1,3 @@
----
-title: "CV"
----
-
 # Curriculum Vitae
 
 ## Current Position
@@ -12,6 +8,19 @@ Berlin · 2025–
 
 Research and curatorial work at the intersection of museum practice, cultural history, and communications. Co-curator of *The Mountains of Tyrol* and the *22nd European Cultural Days 2026: Tyrol*. 
 
+---
+
+## Selected Curatorial Projects
+
+### *The Mountains of Tyrol*
+Museum Europäischer Kulturen, Berlin · 2026 - 2027
+
+Co-curator. Exhibition research on Alpine landscapes, climate change, glaciers, and histories and presents of mountain environments.
+
+### *Christmas Time with All the Senses*
+Museum Europäischer Kulturen, Berlin · 2024 - 2025
+
+Co-curator. Exhibition exploring Christmas traditions through sensory experience, objects, and material culture.
 ---
 
 ## Education
@@ -79,3 +88,5 @@ Freie Universität Berlin, 2024–2026.
 **Memberships**
 - ICOM Germany
 - Friends of the Schwules Museum Berlin
+
+[Download full CV (PDF) →](files/Moritz_Roemer_CV.pdf)
