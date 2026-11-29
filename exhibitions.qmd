@@ -1,13 +1,13 @@
 ---
 title: "Exhibitions"
 ---
-#Curatorial Work
+# Curatorial Work
 ## The Mountains of Tyrol
 **Museum Europäischer Kulturen, Berlin**  
 **26 July 2026 – 25 April 2027**
 
 ![](images/mek_bergetirols_gletscher_close.jpg){fig-alt="The Mountains of Tyrol"}
-Glacier waste collected by the Berlin section of the German Alpine Club
+*Glacier waste collected by the Berlin section of the German Alpine Club.*   
 Foto: Staatliche Museen zu Berlin, Museum Europäischer Kulturen © Mirjam Lotz
 
 
@@ -21,11 +21,11 @@ My contribution focused particularly on research into glaciers, avalanches, and 
 
 ---
 
-##Christmas Time with All the Senses
+## Christmas Time with All the Senses
 **Museum Europäischer Kulturen, Berlin**  
 **29 November 2026 2024 – 5 February 2025**
 
-![](images/weihnachten_5.webp){fig-alt="Christmas Time with All the Senses"}
+![](images/weihnachten_6.webp){fig-alt="Christmas Time with All the Senses"}
 Foto: Staatliche Museen zu Berlin, Museum Europäischer Kulturen © Christian Krug
 
 
@@ -36,7 +36,7 @@ Co-curated with Jane Redlin
 [Exhibition website →](https://www.smb.museum/en/exhibitions/detail/christmas-time-with-all-the-senses/)
 
 ---
-#Featured Exhibitions
+# Featured Exhibitions
 
 **Muslim InVisbilities. Creating Relationships**, since August 2025, Museum Europäischer Kulturen, Curatorial Trainee, [Exhibition website →](https://www.smb.museum/en/museums-institutions/museum-europaeischer-kulturen/exhibitions/detail/muslim-invisibilities-creating-relationships/)
 
@@ -46,7 +46,7 @@ Co-curated with Jane Redlin
 
 **Vamos a la playa. Holidays Under Franco**, June 2025 - December 2025, Museum Europäischer Kulturen, Curatorial Trainee, [Exhibition website →](https://www.smb.museum/en/museums-institutions/museum-europaeischer-kulturen/exhibitions/detail/vamos-a-la-playa/)
 
-** Áimmuin. Re-Connecting Sámi Heritage**, August 2024 - November 2025, Museum Europäischer Kulturen, Curatorial Trainee, [Exhibition website →](link)
+**Áimmuin. Re-Connecting Sámi Heritage**, August 2024 - November 2025, Museum Europäischer Kulturen, Curatorial Trainee, [Exhibition website →](link)
 
 **Flow. The Exhibition on Menstruation**, October 2023 - March 2025, Museum Europäischer Kulturen, Curatorial Trainee, [Exhibition website →](https://www.smb.museum/en/museums-institutions/museum-europaeischer-kulturen/exhibitions/detail/flow-the-exhibition-on-menstruation/)
 
