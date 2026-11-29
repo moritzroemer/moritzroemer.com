@@ -4,6 +4,4 @@
 _site/
 *.html
 *_files/
-_site/
-*.html
-*_files/
+.quarto/
