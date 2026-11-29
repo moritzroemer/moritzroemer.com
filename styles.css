@@ -1,1 +1,126 @@
-/* css styles */
+:root {
+  --blue: #0000ff;
+  --black: #111111;
+  --grey: #777777;
+}
+
+body {
+  background: white;
+  color: var(--black);
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+h1, h2, h3 {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--black);
+}
+
+h1 {
+  font-size: 3.5rem;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+h2 {
+  margin-top: 4rem;
+  font-size: 2rem;
+  border-top: 2px solid var(--blue);
+  padding-top: 1rem;
+}
+
+h3 {
+  font-size: 1.4rem;
+}
+
+a {
+  color: var(--blue);
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.navbar {
+  border-bottom: 2px solid var(--blue);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.content {
+  max-width: 850px;
+}
+
+.figure-caption {
+  color: var(--grey);
+  font-size: 0.85rem;
+}
+
+img {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* Blue Bauhaus navbar */
+
+.navbar {
+  background-color: #0000ff !important;
+  border-bottom: none;
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+  color: white !important;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.navbar-brand:hover,
+.navbar-nav .nav-link:hover {
+  color: white !important;
+  opacity: 0.75;
+}
+
+.navbar-toggler {
+  border-color: white !important;
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+/* Override Quarto/Bootstrap navbar on mobile */
+
+.navbar,
+.navbar-expand-lg,
+.navbar-light,
+.navbar-dark {
+  background-color: #0000ff !important;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: white !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .navbar-brand:hover {
+  color: white !important;
+  opacity: 0.75;
+}
+
+.navbar-toggler {
+  border-color: white !important;
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
