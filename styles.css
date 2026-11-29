@@ -140,3 +140,19 @@ img {
 #quarto-header .navbar-nav .nav-link:hover {
   color: #ffffff !important;
 }
+
+/* Quarto navbar colour override */
+
+:root {
+  --quarto-scss-export-navbar-bg: #0000ff;
+  --bs-primary: #0000ff;
+}
+
+#quarto-header .navbar {
+  background-color: #0000ff !important;
+}
+
+#quarto-header .navbar-brand,
+#quarto-header .nav-link {
+  color: white !important;
+}
