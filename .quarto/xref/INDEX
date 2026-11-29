@@ -4,5 +4,17 @@
   },
   "about.qmd": {
     "about.html": "13fb1fe6"
+  },
+  "exhibitions.qmd": {
+    "exhibitions.html": "edc468d0"
+  },
+  "research.qmd": {
+    "research.html": "d9823889"
+  },
+  "publications.qmd": {
+    "publications.html": "23405147"
+  },
+  "cv.qmd": {
+    "cv.html": "ee0d34dc"
   }
 }

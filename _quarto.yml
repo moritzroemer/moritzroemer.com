@@ -4,6 +4,7 @@ project:
 
 website:
   title: "Moritz Roemer"
+  site-url: "https://moritzroemer.com"
   navbar:
     background: "#0000ff"
     foreground: "#ffffff"
