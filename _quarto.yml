@@ -5,6 +5,8 @@ project:
 website:
   title: "Moritz Roemer"
   navbar:
+    background: "#0000ff"
+    foreground: "#ffffff"
     left:
       - href: index.qmd
         text: Home
@@ -16,3 +18,10 @@ website:
         text: Exhibitions
       - href: cv.qmd
         text: CV
+
+format:
+  html:
+    theme:
+      - default
+    css: styles.css
+
