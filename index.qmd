@@ -10,29 +10,20 @@ My research explores how scientific knowledge, technologies, and everyday practi
 
 Currently, I work as a research associate at the Museum Europäischer Kulturen in Berlin, where I curate exhibitions and conduct research on cultural history and material practices.
 
-### Current Exhibition
+## Current Exhibition
 
-{.grid}
+![](images/mek_bergetirols_gletscher_close.jpg){fig-alt="Exhibition view of Die Berge Tirols"}
 
-{.g-col-5}
-
-
-![] (mek_bergetirols_gletscher_close.jpg){fig-alt="Exhibition view of Die Berge Tirols"}
-
-
-
-{.g-col-7}
 ### *The Mountains of Tyrol*
 
 **Museum Europäischer Kulturen, Berlin**  
 26 July 2026 – 25 April 2027
 
-*The Mountains of Tyrol* explores the history and present of the Alpine landscape — from everyday practices and mountain knowledge to questions of climate change, glaciers, and the transformation of environments.
+*The Mountains of Tyrol* explores the cultural histories of the Alpine landscape — from everyday practices and mountain knowledge to questions of climate change, glaciers, and changing environments.
 
 Curated by Moritz Roemer and Franka Schneider.
 
 [Visit exhibition website →](https://www.smb.museum/en/exhibitions/detail/the-mountains-of-tyrol/)
-
 
 ## Current Research
 
