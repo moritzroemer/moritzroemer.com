@@ -9,3 +9,39 @@ I am a curator and researcher working at the intersection of history of science,
 My research explores how scientific knowledge, technologies, and everyday practices shape human relationships with the world around us.
 
 Currently, I work as a research associate at the Museum Europäischer Kulturen in Berlin, where I curate exhibitions and conduct research on cultural history and material practices.
+
+### Current Exhibition
+
+{.grid}
+
+{.g-col-5}
+
+
+![] (mek_bergetirols_gletscher_close.jpg){fig-alt="Exhibition view of Die Berge Tirols"}
+
+
+
+{.g-col-7}
+### *The Mountains of Tyrol*
+
+**Museum Europäischer Kulturen, Berlin**  
+26 July 2026 – 25 April 2027
+
+*The Mountains of Tyrol* explores the history and present of the Alpine landscape — from everyday practices and mountain knowledge to questions of climate change, glaciers, and the transformation of environments.
+
+Curated by Moritz Roemer and Franka Schneider.
+
+[Visit exhibition website →](https://www.smb.museum/en/exhibitions/detail/the-mountains-of-tyrol/)
+
+
+## Current Research
+
+My current research examines the cultural history of fermentation and human–microbial relations in German households from the late nineteenth century to the present. Through the history of lactic acid fermentation, I explore changing understandings of bacteria, hygiene, health, and everyday technologies.
+
+
+
+
+
+## Contact
+
+[Email](mailto:moritzroemer@icloud.com)
