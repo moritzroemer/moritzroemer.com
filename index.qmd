@@ -2,7 +2,6 @@
 title: "Moritz Roemer"
 ---
 
-# Moritz Roemer
 
 I am a curator and researcher working at the intersection of history of science, technology studies, museum practice, and material culture.
 
@@ -13,13 +12,14 @@ Currently, I work as a research associate at the Museum Europäischer Kulturen i
 ## Current Exhibition
 
 ![](images/mek_bergetirols_gletscher_close.jpg){fig-alt="Exhibition view of Die Berge Tirols"}
+Foto: Staatliche Museen zu Berlin, Museum Europäischer Kulturen © Mirjam Lotz
 
 ### *The Mountains of Tyrol*
 
 **Museum Europäischer Kulturen, Berlin**  
 26 July 2026 – 25 April 2027
 
-*The Mountains of Tyrol* explores the cultural histories of the Alpine landscape — from everyday practices and mountain knowledge to questions of climate change, glaciers, and changing environments.
+*The Mountains of Tyrol* explores the relationships between humans and mountains in the Alpine landscape — from everyday practices and mountain knowledge to questions of climate change, avalanche management, and the future of mountain pasture farming.
 
 Curated by Moritz Roemer and Franka Schneider.
 
