@@ -124,3 +124,19 @@ img {
 .navbar-toggler-icon {
   filter: brightness(0) invert(1);
 }
+
+/* Quarto navbar override */
+
+#quarto-header .navbar {
+  background-color: #0000ff !important;
+}
+
+#quarto-header .navbar-brand,
+#quarto-header .navbar-nav .nav-link {
+  color: #ffffff !important;
+}
+
+#quarto-header .navbar-brand:hover,
+#quarto-header .navbar-nav .nav-link:hover {
+  color: #ffffff !important;
+}
