@@ -1,9 +1,10 @@
 ---
 title: "Moritz Roemer"
 subtitle: "Curator and Researcher"
-description: "Moritz Roemer is a curator and researcher at the Museum Europäischer Kulturen in Berlin working on museums, history of science and technology, material culture, and human–environment relations."
 include-in-header:
   text: |
+    <meta name="description" content="Moritz Roemer is a curator and researcher at the Museum Europäischer Kulturen in Berlin working on museums, history of science and technology, material culture, and human–environment relations.">
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -17,29 +18,30 @@ include-in-header:
       "url": "https://moritzroemer.com",
       "sameAs": [
         "https://www.linkedin.com/in/moritz-roemer-82a41b153/",
-        "https://orcid.org/0009-0005-1896-8372"
+        "https://orcid.org/0009-0005-1896-8372",
         "https://www.smb.museum/ueber-uns/mitarbeit/detail/moritz-roemer/"
       ]
     }
     </script>
 ---
 
+::: {.grid .home-intro-grid}
 
-::: columns
-
-::: {.column width="40%"}
-
-<img src="images/portrait.png" width="250">
-
-:::
-
-::: {.column width="60%"}
+::: {.g-col-12 .g-col-md-8}
 
 I am a curator and researcher working at the intersection of history of science, technology studies, museum practice, and material culture.
 
 My research explores how scientific knowledge, technologies, and everyday practices shape human relationships with the world around us.
 
 Currently, I work as a research associate at the [Museum Europäischer Kulturen](https://www.smb.museum/museen-und-einrichtungen/museum-europaeischer-kulturen/), Berlin, where I curate exhibitions and conduct research on cultural history and material practices.
+
+:::
+
+::: {.g-col-12 .g-col-md-4}
+
+<img src="images/portrait.png" alt="Portrait of Moritz Roemer" style="display:block; width:100%; max-width:240px; height:auto; margin:0;">
+
+:::
 
 :::
 
