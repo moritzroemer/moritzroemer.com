@@ -4,6 +4,7 @@ project:
 
 website:
   title: "Moritz Roemer"
+  favicon: images/favicon.png
   site-url: "https://moritzroemer.com"
   description: "Moritz Roemer is a curator and researcher at the Museum Europäischer Kulturen in Berlin. His research explores the history of science and technology, museums, material culture, and human–environment relations."
   navbar:

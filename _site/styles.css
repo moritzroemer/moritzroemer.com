@@ -168,3 +168,11 @@ img {
 #quarto-header .nav-link {
   color: white !important;
 }
+
+.columns {
+  align-items: flex-start;
+}
+
+.column img {
+  display: block;
+}

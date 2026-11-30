@@ -24,9 +24,16 @@ include-in-header:
     </script>
 ---
 
+
 ::: columns
 
-::: {.column width="70%"}
+::: {.column width="40%"}
+
+<img src="images/portrait.png" width="250">
+
+:::
+
+::: {.column width="60%"}
 
 I am a curator and researcher working at the intersection of history of science, technology studies, museum practice, and material culture.
 
@@ -34,11 +41,7 @@ My research explores how scientific knowledge, technologies, and everyday practi
 
 Currently, I work as a research associate at the [Museum Europäischer Kulturen](https://www.smb.museum/museen-und-einrichtungen/museum-europaeischer-kulturen/), Berlin, where I curate exhibitions and conduct research on cultural history and material practices.
 
-
-::: {.column width="30%"}
-
-![](images/portrait.png){width=220 fig-alt="Portrait of Moritz Roemer"}
-
+:::
 
 ## Current Exhibition
 
