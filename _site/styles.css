@@ -169,10 +169,22 @@ img {
   color: white !important;
 }
 
-.columns {
-  align-items: flex-start;
+/* Homepage introduction grid */
+
+.home-intro-grid {
+  align-items: start;
+  column-gap: 2.5rem;
+  row-gap: 1.5rem;
 }
 
-.column img {
+.home-intro-grid .g-col-md-4 {
+  align-self: start;
+}
+
+.home-intro-grid img {
   display: block;
+  margin: 0;
+  width: 100%;
+  max-width: 240px;
+  height: auto;
 }
