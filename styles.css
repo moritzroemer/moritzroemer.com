@@ -188,3 +188,10 @@ img {
   max-width: 240px;
   height: auto;
 }
+
+.exhibition-banner {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    margin-bottom: 1.5rem;
+}

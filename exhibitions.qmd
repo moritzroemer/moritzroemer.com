@@ -1,15 +1,13 @@
 ---
 title: "Exhibitions"
 ---
+![](images/mek_bergetirols_gletscher_close.jpg){.exhibition-banner}
+*Glacier waste collected by the Berlin section of the German Alpine Club.*   
+© Staatliche Museen zu Berlin, Museum Europäischer Kulturen / Mirjam Lotz
 
 ## The Mountains of Tyrol
 **Museum Europäischer Kulturen, Berlin**  
 **26 July 2026 – 25 April 2027**
-
-![](images/mek_bergetirols_gletscher_close.jpg){fig-alt="The Mountains of Tyrol"}
-*Glacier waste collected by the Berlin section of the German Alpine Club.*   
-Foto: Staatliche Museen zu Berlin, Museum Europäischer Kulturen © Mirjam Lotz
-
 
 Co-curated with Franka Schneider.
 
@@ -20,14 +18,12 @@ My contribution focused particularly on research into glaciers, avalanches, and 
 [Exhibition website →](https://www.smb.museum/en/exhibitions/detail/the-mountains-of-tyrol/)
 
 ---
+![](images/christmas_alt.jpg){.exhibition-banner}
+© Staatliche Museen zu Berlin, Museum Europäischer Kulturen / Christian Krug
 
 ## Christmas Time with All the Senses
 **Museum Europäischer Kulturen, Berlin**  
 **29 November 2026 2024 – 5 February 2025**
-
-![](images/weihnachten_6.jpg){fig-alt="Christmas Time with All the Senses"}
-Foto: Staatliche Museen zu Berlin, Museum Europäischer Kulturen © Christian Krug
-
 
 Co-curated with Jane Redlin
 
@@ -38,50 +34,83 @@ Co-curated with Jane Redlin
 ---
 ## Other Exhibitions
 
+![](images/muslimische_unsichtbarkeiten.jpg){.exhibition-banner}
+*Hand of Fatima in the MEK collection*   
+© Staatliche Museen zu Berlin, Museum Europäischer Kulturen / Christian Krug
+
 **Muslim InVisbilities. Creating Relationships**  
 since August 2025 · Museum Europäischer Kulturen  
 Curatorial Trainee  
 [Exhibition website →](https://www.smb.museum/en/museums-institutions/museum-europaeischer-kulturen/exhibitions/detail/muslim-invisibilities-creating-relationships/)
+
+![](images/allhandson.jpg){.exhibition-banner}
+*Basketry and fashion*   
+© Staatliche Museen zu Berlin, Museum Europäischer Kulturen / David von Becker
 
 **ALL HANDS ON: Basketry**   
 May 2022 - April 2026 · Museum Europäischer Kulturen  
 Curatorial Trainee   
 [Exhibition website →](https://www.smb.museum/en/museums-institutions/museum-europaeischer-kulturen/exhibitions/detail/all-hands-on-basketry/)
 
-**Flight. Photographs from Moldova, Armenia and Georgia by Frank Gaudlitze**   
+![](images/flight.jpg){.exhibition-banner}
+*Ludmilla K., 23, from Kyjiw/Ukraine in Călărășeuca/Moldova, detail, October 2022*   
+© Frank Gaudlitz
+
+**Flight. Photographs from Moldova, Armenia and Georgia by Frank Gaudlitz**   
 September 2025 - March 2026 · Museum Europäischer Kulturen  
 Curatorial Trainee  
 [Exhibition website →](https://www.smb.museum/en/museums-institutions/museum-europaeischer-kulturen/exhibitions/detail/flight/)
+
+![](images/vamos.jpg){.exhibition-banner}
+*Ulrike Weiss, Arbeiten in der Ausstellung*   
+© Staatliche Museen zu Berlin, Museum Europäischer Kulturen / Christian Krug
 
 **Vamos a la playa. Holidays Under Franco**  
 June 2025 - December 2025 · Museum Europäischer Kulturen  
 Curatorial Trainee   
 [Exhibition website →](https://www.smb.museum/en/museums-institutions/museum-europaeischer-kulturen/exhibitions/detail/vamos-a-la-playa/)
 
+![](images/aimmuin.jpg){.exhibition-banner}
+*Working in Áimmuin, February 2024*   
+© Staatliche Museen zu Berlin, Museum Europäischer Kulturen / Christian Krug
+
 **Áimmuin. Re-Connecting Sámi Heritage**  
 August 2024 - November 2025 · Museum Europäischer Kulturen  
 Curatorial Trainee  
 [Exhibition website →](https://www.smb.museum/en/exhibitions/detail/aimmuin/)
+
+![](flow.jpg){.exhibition-banner}
+*Trying on historic period underwear*   
+© Staatliche Museen zu Berlin, Museum Europäischer Kulturen / Christian Krug
 
 **Flow. The Exhibition on Menstruation**  
 October 2023 - March 2025 · Museum Europäischer Kulturen  
 Curatorial Trainee  
 [Exhibition website →](https://www.smb.museum/en/museums-institutions/museum-europaeischer-kulturen/exhibitions/detail/flow-the-exhibition-on-menstruation/)
 
+![](unseen.jpg){.exhibition-banner}
+*Conservators Sophie Gurjanov and Kristina Mösl at work .*   
+© Stiftung Preußischer Kulturbesitz / photothek / Thomas Imo
+
 **(Un)seen Stories. Looking, Locating, Illuminating**  
 May 2024 - August 2024 · Kupferstichkabinett  
 Curatorial Trainee  
 [Exhibition website →](https://www.smb.museum/en/exhibitions/detail/unseen-stories/)
+
+![](images/buzzing.jpg){.exhibition-banner}   
+© Staatliche Museen zu Berlin, Museum Europäischer Kulturen / Martin Franken
 
 **Buzzing Slovenia. Of Bees and People**  
 June 2023 - April 2024 · Museum Europäischer Kulturen  
 Curatorial Trainee  
 [Exhibition website →](https://www.smb.museum/en/museums-institutions/museum-europaeischer-kulturen/exhibitions/detail/buzzing-slovenia/)
 
+
 **Encantadas: Transcendental Brazilian Art**  
 March 2022 - July 2022 · Schwules Museum  
 Digital Curation Assistant  
 [Exhibition website →](https://www.schwulesmuseum.de/ausstellung/encantadas/?lang=en)
+
 
 **Mercury Rising – Inter* Hermstory[ies] Now and Then**  
 October 2021 - April 2022 · Schwules Museum  
