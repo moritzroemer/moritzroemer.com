@@ -193,7 +193,7 @@ img {
     width: 100%;
     aspect-ratio: 16 / 9;
     object-fit: cover;
-    margin-bottom: 0,2rem;
+    margin-bottom: 0.2rem;
 }
 
 /* MULTIMODAL PAGE */
@@ -390,6 +390,7 @@ img {
   display: block;
   width: 100%;
   height: auto;
+  margin: 0;
 }
 
 .event-gallery-item p {

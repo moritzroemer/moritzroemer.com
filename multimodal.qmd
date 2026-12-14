@@ -8,7 +8,7 @@ I have developed and produced a range of public events, including artist-led wor
 
 ### Yodelling Workshop
 
-:::: {.event-gallery event-gallery--single}
+:::: {.event-gallery .event-gallery--single}
 
 ::: {.event-gallery-item}
 ![](images/yodel_workshop.jpg){.event-photo}
@@ -22,7 +22,7 @@ Yodelling workshop
 
 ### Concert and Discussion with NENDA
 
-:::: {.event-gallery event-gallery--nenda}
+:::: {.event-gallery .event-gallery--nenda}
 
 ::: {.event-gallery-item}
 ![](images/nenda_2.jpg){.event-photo}
@@ -52,7 +52,7 @@ Discussion with NENDA.
 
 ### A Picnic for 100 with Chef Viktoria Fahringer
 
-:::: {.event-gallery event-gallery--picnic}
+:::: {.event-gallery .event-gallery--picnic}
 
 ::: {.event-gallery-item}
 ![](images/fahringer_1.jpg){.event-photo}
@@ -82,7 +82,7 @@ For the exhibition *The Mountains of Tyrol* at the Museum Europäischer Kulturen
 
 The guide also features excerpts from interviews conducted in collaboration with the Institut für Geschichtswissenschaften und Empirische Kulturwissenschaften at the University of Innsbruck, bringing additional voices and perspectives into the exhibition experience.
 
-**Listen:** [Bloomberg Connects audio guide – link to be added]
+**Listen:** [https://links.bloombergconnects.org/6Ggw/vsfp6l9f]
 
 ***
 
