@@ -4,14 +4,14 @@ title: "Multimodal"
 
 ## Events
 
-I have developed and produced a range of public events, including artist-led workshops, concerts, and culinary events. These formats invite visitors to engage with exhibition themes through making, performance, conversation, and shared sensory experiences, extending the encounter beyond the conventional exhibition visit.
+I have developed and produced a wide range of public events, including artist-led workshops, concerts, discussions, and culinary events. The examples below represent a selection of this work. These formats invite visitors to engage with exhibition themes through making, performance, conversation, and shared sensory experiences, extending the encounter beyond the conventional exhibition visit.
 
 ### Yodelling Workshop
 
 :::: {.event-gallery .event-gallery--single}
 
 ::: {.event-gallery-item}
-![](images/yodel_workshop.jpg){.event-photo}
+![](images/optimized/yodel_workshop.jpg){.event-photo loading="lazy" decoding="async"}
 
 Yodelling workshop
 
@@ -25,7 +25,7 @@ Yodelling workshop
 :::: {.event-gallery .event-gallery--nenda}
 
 ::: {.event-gallery-item}
-![](images/nenda_2.jpg){.event-photo}
+![](images/optimized/nenda_2.jpg){.event-photo loading="lazy" decoding="async"}
 
 NENDA performing for the audience.
 
@@ -33,7 +33,7 @@ NENDA performing for the audience.
 :::
 
 ::: {.event-gallery-item}
-![](images/nenda_1.jpg){.event-photo}
+![](images/optimized/nenda_1.jpg){.event-photo loading="lazy" decoding="async"}
 
 Concert by NENDA.
 
@@ -41,7 +41,7 @@ Concert by NENDA.
 :::
 
 ::: {.event-gallery-item}
-![](images/nenda_3.jpg){.event-photo}
+![](images/optimized/nenda_3.jpg){.event-photo loading="lazy" decoding="async"}
 
 Discussion with NENDA.
 
@@ -55,7 +55,7 @@ Discussion with NENDA.
 :::: {.event-gallery .event-gallery--picnic}
 
 ::: {.event-gallery-item}
-![](images/fahringer_1.jpg){.event-photo}
+![](images/optimized/fahringer_1.jpg){.event-photo loading="lazy" decoding="async"}
 
 Chef Viktoria Fahringer.
 
@@ -63,7 +63,7 @@ Chef Viktoria Fahringer.
 :::
 
 ::: {.event-gallery-item}
-![](images/fahringer_2.jpg){.event-photo}
+![](images/optimized/fahringer_2.jpg){.event-photo loading="lazy" decoding="async"}
 
 A shared picnic for 100 people.
 
@@ -82,7 +82,7 @@ For the exhibition *The Mountains of Tyrol* at the Museum Europäischer Kulturen
 
 The guide also features excerpts from interviews conducted in collaboration with the Institut für Geschichtswissenschaften und Empirische Kulturwissenschaften at the University of Innsbruck, bringing additional voices and perspectives into the exhibition experience.
 
-**Listen:** [https://links.bloombergconnects.org/6Ggw/vsfp6l9f]
+**Listen on the Bloomberg Connects App:** [The Mountains of Tyrol audio guide](https://links.bloombergconnects.org/6Ggw/vsfp6l9f)
 
 ***
 

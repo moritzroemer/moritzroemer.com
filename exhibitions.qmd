@@ -36,7 +36,7 @@ Co-curated with Franka Schneider.
 ## Christmas Time with All the Senses
 **Museum Europäischer Kulturen, Berlin**  
 **29 November 2024 – 5 February 2025**
-![](images/christmas_alt.jpg){.exhibition-banner}
+![](images/weihnachten_alt.jpg){.exhibition-banner}
 Visitors exploring Christmas objects 
 *© Staatliche Museen zu Berlin, Museum Europäischer Kulturen / Christian Krug*
 
