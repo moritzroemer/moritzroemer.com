@@ -1,0 +1,107 @@
+---
+title: "Multimodal"
+---
+
+## Events
+
+I have developed and produced a range of public events, including artist-led workshops, concerts, and culinary events. These formats invite visitors to engage with exhibition themes through making, performance, conversation, and shared sensory experiences, extending the encounter beyond the conventional exhibition visit.
+
+### Selected Events
+
+The following images document a selection of events I have developed and produced.
+
+:::: {.multimodal-gallery}
+
+::: {.gallery-item}
+<div class="image-placeholder image-placeholder--landscape">
+Horizontal image placeholder
+</div>
+
+::: {.gallery-caption}
+[Event title / Image description]  
+*[Copyright holder / Photographer]*
+:::
+:::
+
+::: {.gallery-item}
+<div class="image-placeholder image-placeholder--portrait">
+Vertical image placeholder
+</div>
+
+::: {.gallery-caption}
+[Event title / Image description]  
+*[Copyright holder / Photographer]*
+:::
+:::
+
+::: {.gallery-item}
+<div class="image-placeholder image-placeholder--landscape">
+Horizontal image placeholder
+</div>
+
+::: {.gallery-caption}
+[Event title / Image description]  
+*[Copyright holder / Photographer]*
+:::
+:::
+
+::: {.gallery-item}
+<div class="image-placeholder image-placeholder--portrait">
+Vertical image placeholder
+</div>
+
+::: {.gallery-caption}
+[Event title / Image description]  
+*[Copyright holder / Photographer]*
+:::
+:::
+
+::::
+
+***
+
+## Audio Guide
+
+### The Mountains of Tyrol
+
+For the exhibition *The Mountains of Tyrol* at the Museum Europäischer Kulturen, I developed an audio guide that invites visitors to explore the exhibition through a family-friendly hiking tour through the mountains.
+
+The guide also features excerpts from interviews conducted in collaboration with the Institut für Geschichtswissenschaften und Empirische Kulturwissenschaften at the University of Innsbruck, bringing additional voices and perspectives into the exhibition experience.
+
+**Listen:** [Bloomberg Connects audio guide – link to be added]
+
+***
+
+## Social Media
+
+Alongside my curatorial work, I have developed and produced a wide range of social media content, particularly short-form video. The following Instagram Reels represent a selection of my work.
+
+### Selected Videos
+
+:::: {.reel-gallery}
+
+::: {.reel-item}
+<div class="reel-placeholder">
+Instagram Reel 01
+
+Embed to be added
+</div>
+:::
+
+::: {.reel-item}
+<div class="reel-placeholder">
+Instagram Reel 02
+
+Embed to be added
+</div>
+:::
+
+::: {.reel-item}
+<div class="reel-placeholder">
+Instagram Reel 03
+
+Embed to be added
+</div>
+:::
+
+:::: 
