@@ -1,6 +1,7 @@
 ---
 title: "Exhibitions"
 ---
+
 ![](images/mek_bergetirols_gletscher_close.jpg){.exhibition-banner}
 *Glacier waste collected by the Berlin section of the German Alpine Club.*   
 © Staatliche Museen zu Berlin, Museum Europäischer Kulturen / Mirjam Lotz
