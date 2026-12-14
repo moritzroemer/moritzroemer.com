@@ -6,54 +6,68 @@ title: "Multimodal"
 
 I have developed and produced a range of public events, including artist-led workshops, concerts, and culinary events. These formats invite visitors to engage with exhibition themes through making, performance, conversation, and shared sensory experiences, extending the encounter beyond the conventional exhibition visit.
 
-### Selected Events
+### Yodelling Workshop
 
-The following images document a selection of events I have developed and produced.
+:::: {.event-gallery event-gallery--single}
 
-:::: {.multimodal-gallery}
+::: {.event-gallery-item}
+![](images/yodel_workshop.jpg){.event-photo}
 
-::: {.gallery-item}
-<div class="image-placeholder image-placeholder--landscape">
-Horizontal image placeholder
-</div>
+Yodelling workshop
 
-::: {.gallery-caption}
-[Event title / Image description]  
-*[Copyright holder / Photographer]*
-:::
+*© Staatliche Museen zu Berlin, Museum Europäischer Kulturen / Yu Mitomi*
 :::
 
-::: {.gallery-item}
-<div class="image-placeholder image-placeholder--portrait">
-Vertical image placeholder
-</div>
+::::
 
-::: {.gallery-caption}
-[Event title / Image description]  
-*[Copyright holder / Photographer]*
-:::
-:::
+### Concert and Discussion with NENDA
 
-::: {.gallery-item}
-<div class="image-placeholder image-placeholder--landscape">
-Horizontal image placeholder
-</div>
+:::: {.event-gallery event-gallery--nenda}
 
-::: {.gallery-caption}
-[Event title / Image description]  
-*[Copyright holder / Photographer]*
-:::
+::: {.event-gallery-item}
+![](images/nenda_2.jpg){.event-photo}
+
+NENDA performing for the audience.
+
+*© Staatliche Museen zu Berlin, Museum Europäischer Kulturen / Yu Mitomi*
 :::
 
-::: {.gallery-item}
-<div class="image-placeholder image-placeholder--portrait">
-Vertical image placeholder
-</div>
+::: {.event-gallery-item}
+![](images/nenda_1.jpg){.event-photo}
 
-::: {.gallery-caption}
-[Event title / Image description]  
-*[Copyright holder / Photographer]*
+Concert by NENDA.
+
+*© Staatliche Museen zu Berlin, Museum Europäischer Kulturen / Yu Mitomi*
 :::
+
+::: {.event-gallery-item}
+![](images/nenda_3.jpg){.event-photo}
+
+Discussion with NENDA.
+
+*© Staatliche Museen zu Berlin, Museum Europäischer Kulturen / Yu Mitomi*
+:::
+
+::::
+
+### A Picnic for 100 with Chef Viktoria Fahringer
+
+:::: {.event-gallery event-gallery--picnic}
+
+::: {.event-gallery-item}
+![](images/fahringer_1.jpg){.event-photo}
+
+Chef Viktoria Fahringer.
+
+*© Staatliche Museen zu Berlin, Museum Europäischer Kulturen / Yu Mitomi*
+:::
+
+::: {.event-gallery-item}
+![](images/fahringer_2.jpg){.event-photo}
+
+A shared picnic for 100 people.
+
+*© Staatliche Museen zu Berlin, Museum Europäischer Kulturen / Yu Mitomi*
 :::
 
 ::::

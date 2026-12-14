@@ -335,3 +335,104 @@ img {
     width: 100%;
   }
 }
+
+/* MOUNTAINS OF TYROL PHOTO GALLERY */
+
+.tyrol-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.8fr);
+  gap: 1.25rem;
+  align-items: start;
+  margin: 1.5rem 0 1.5rem;
+}
+
+.tyrol-gallery-item {
+  min-width: 0;
+}
+
+.tyrol-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.tyrol-gallery-item p {
+  margin: 0.3rem 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.tyrol-gallery-item p:has(.tyrol-photo) {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .tyrol-gallery {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+/* MULTIMODAL EVENT GALLERIES */
+
+.event-gallery {
+  display: grid;
+  gap: 1.25rem;
+  align-items: start;
+  margin: 1rem 0 2.5rem;
+}
+
+.event-gallery-item {
+  min-width: 0;
+}
+
+.event-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.event-gallery-item p {
+  margin: 0.35rem 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.event-gallery-item p:has(.event-photo) {
+  margin: 0;
+}
+
+/* Yodelling workshop */
+.event-gallery--single {
+  grid-template-columns: 1fr;
+  max-width: 760px;
+}
+
+/* NENDA: large landscape image, two portraits below */
+.event-gallery--nenda {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.event-gallery--nenda .event-gallery-item:first-child {
+  grid-column: 1 / -1;
+  max-width: 760px;
+  width: 100%;
+  justify-self: center;
+}
+
+/* Picnic: two portrait photographs side by side */
+.event-gallery--picnic {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .event-gallery--nenda,
+  .event-gallery--picnic {
+    grid-template-columns: 1fr;
+  }
+
+  .event-gallery--nenda .event-gallery-item:first-child {
+    grid-column: auto;
+  }
+}
