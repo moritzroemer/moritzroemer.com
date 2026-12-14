@@ -274,12 +274,12 @@ img {
   padding: 1rem;
 }
 
-/* BEWEGUNGSMELDER GALLERY */
+/* MOTION DETECTOR GALLERY */
 
 .bewegungsmelder-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 1.5rem;
   align-items: start;
   margin: 1.5rem 0 2rem;
 }
@@ -288,30 +288,50 @@ img {
   min-width: 0;
 }
 
+/* Portrait-oriented image window */
+.bewegungsmelder-photo {
+  aspect-ratio: 5 / 6;
+  overflow: hidden;
+  margin-bottom: 0.75rem;
+}
+
+.bewegungsmelder-photo p {
+  height: 100%;
+  margin: 0;
+}
+
 .bewegungsmelder-image {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
+  object-position: 42% center;
+  margin: 0;
 }
 
+/* Centre the third project in the second row */
+.bewegungsmelder-item:nth-child(3) {
+  grid-column: 1 / -1;
+  width: calc(50% - 0.75rem);
+  justify-self: center;
+}
+
+/* Captions and credits */
 .bewegungsmelder-item p {
-  margin: 0.35rem 0;
   font-size: 0.9rem;
   line-height: 1.45;
+  margin: 0.35rem 0;
 }
 
-.bewegungsmelder-item p:has(.bewegungsmelder-image) {
-  margin: 0 0 0.5rem;
-}
-
-@media (max-width: 800px) {
-  .bewegungsmelder-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 550px) {
+/* Mobile */
+@media (max-width: 600px) {
   .bewegungsmelder-grid {
     grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .bewegungsmelder-item:nth-child(3) {
+    grid-column: auto;
+    width: 100%;
   }
 }

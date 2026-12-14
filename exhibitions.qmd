@@ -140,7 +140,9 @@ The MEK's *Motion Detector* series brings collection objects into dialogue with 
 :::: {.bewegungsmelder-grid}
 
 ::: {.bewegungsmelder-item}
+::: {.bewegungsmelder-photo}
 ![](images/mutter.jpg){.bewegungsmelder-image}
+:::
 
 [Motion Detector No. 24: Woman ≠ Mother?](https://www.smb.museum/en/museums-institutions/museum-europaeischer-kulturen/about-us/whats-new/detail/motion-detector-no-24-woman-mother/)
 
@@ -150,7 +152,9 @@ The MEK's *Motion Detector* series brings collection objects into dialogue with 
 :::
 
 ::: {.bewegungsmelder-item}
+::: {.bewegungsmelder-photo}
 ![](images/cannabis.jpg){.bewegungsmelder-image}
+:::
 
 [Motion Detector No. 25: Beer, Booze – Bud?](https://www.smb.museum/en/museums-institutions/museum-europaeischer-kulturen/about-us/whats-new/detail/motion-detector-no-25-beer-booze-bud/)
 
@@ -160,7 +164,9 @@ The MEK's *Motion Detector* series brings collection objects into dialogue with 
 :::
 
 ::: {.bewegungsmelder-item}
+::: {.bewegungsmelder-photo}
 ![](images/mars.jpg){.bewegungsmelder-image}
+:::
 
 [Motion Detector No. 26: Life on Mars?](https://www.smb.museum/en/museums-institutions/museum-europaeischer-kulturen/about-us/whats-new/detail/motion-detector-no-26-life-on-mars/)
 
