@@ -133,36 +133,36 @@ Digital Curation Assistant
 [Exhibition website →](https://www.schwulesmuseum.de/ausstellung/mercury-rising-inter-hermstoryies-now-and-then/)
 
 
-### Bewegungsmelder
+### Motion Detector
 
-The MEK's *Bewegungsmelder* series brings collection objects into dialogue with contemporary issues. I contributed to three editions of the series, two in collaboration with colleagues and one independently.
+The MEK's *Motion Detector* series brings collection objects into dialogue with contemporary issues. I contributed to three editions of the series, two in collaboration with colleagues and one independently.
 
 :::: {.bewegungsmelder-grid}
 
 ::: {.bewegungsmelder-item}
-![](images/mutter.webp){.bewegungsmelder-image}
+![](images/mutter.jpg){.bewegungsmelder-image}
 
-[Bewegungsmelder Nr. 24: Frau ≠ Mutter?!](https://www.smb.museum/museen-einrichtungen/museum-europaeischer-kulturen/ueber-uns/nachrichten/detail/bewegungsmelder-nr-24-frau-mutter/)
+[Motion Detector No. 24: Woman ≠ Mother?](https://www.smb.museum/en/museums-institutions/museum-europaeischer-kulturen/about-us/whats-new/detail/motion-detector-no-24-woman-mother/)
 
 13 March 2024 · With Susanne Boersma
 
-*© Staatliche Museen zu Berlin, Museum Europäischer Kulturen*
+*© Staatliche Museen zu Berlin, Museum Europäischer Kulturen / Christian Krug*
 :::
 
 ::: {.bewegungsmelder-item}
-![](images/cannabis.webp){.bewegungsmelder-image}
+![](images/cannabis.jpg){.bewegungsmelder-image}
 
-[Bewegungsmelder Nr. 25: Kippen, Schnaps – Gras?!](https://www.smb.museum/museen-einrichtungen/museum-europaeischer-kulturen/ueber-uns/nachrichten/detail/bewegungsmelder-nr-25-kippen-schnaps-gras/)
+[Motion Detector No. 25: Beer, Booze – Bud?](https://www.smb.museum/en/museums-institutions/museum-europaeischer-kulturen/about-us/whats-new/detail/motion-detector-no-25-beer-booze-bud/)
 
 10 July 2024 · With Sofia Botvinnik
 
-*© Staatliche Museen zu Berlin, Museum Europäischer Kulturen*
+*© Staatliche Museen zu Berlin, Museum Europäischer Kulturen / Christian Krug*
 :::
 
 ::: {.bewegungsmelder-item}
-![](images/mars.webp){.bewegungsmelder-image}
+![](images/mars.jpg){.bewegungsmelder-image}
 
-[Bewegungsmelder Nr. 26: Leben auf dem Mars?](https://www.smb.museum/museen-einrichtungen/museum-europaeischer-kulturen/ueber-uns/nachrichten/detail/bewegungsmelder-nr-26-leben-auf-dem-mars/)
+[Motion Detector No. 26: Life on Mars?](https://www.smb.museum/en/museums-institutions/museum-europaeischer-kulturen/about-us/whats-new/detail/motion-detector-no-26-life-on-mars/)
 
 20 March 2025 · Independently developed
 
